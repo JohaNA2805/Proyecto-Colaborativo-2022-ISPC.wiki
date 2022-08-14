@@ -1,6 +1,5 @@
-A continuación se anexa la retrospectiva grupal como cierre de Sprint.
+a continuación se brinda link de la retrospetiva grupal.
 
-![retrospectiva grupal](https://user-images.githubusercontent.com/99922450/184542566-c9788a4a-b354-4b16-b0b7-547773256f82.png)
+https://ideaboardz.com/retros/export/4511405/Sprint1.pdf
 
-
-(comentarios: Nuestro Scrum Master se dio la baja en la carrera, por eso lo añade otro scrum)
+(comentarios: Nuestro Scrum MasTer se dio la baja en la carrera, por eso lo añade otro scrum)
